@@ -1,0 +1,19 @@
+With rising health awareness and limited time for in-person consultations, a significant portion of 
+users now rely on digital health tools for personalized dietary and exercise guidance. Nutrio is 
+designed to meet this demand by providing a personalized and accessible solution. The website 
+creates tailored meal and workout plans based on user input, delivering these directly through an 
+easy-to-use platform. 
+
+Generic health websites often lack the personal touch needed for effective guidance, providing the 
+same information to all users regardless of their unique requirements. Nutrio aims to address this 
+gap by gathering user data—such as age, weight, height, and health goals—and using it to deliver 
+personalized plans that cater to individual needs, improving both usability and effectiveness. 
+
+The need for digital health solutions emerged alongside advances in wearable technology and 
+health data collection. Studies from sources like the American Journal of Public Health indicate 
+that personalized digital health platforms improve user engagement by over 50%.
+
+Platforms like MyFitnessPal and HealthifyMe offer calorie tracking and activity logging, but 
+often lack customized, dynamic plans based on individual metrics. Nutrio addresses this gap by 
+focusing on tailored plans, privacy, and simple navigation, using server-side scripts to pull 
+personalized data from the MySQL database. 
